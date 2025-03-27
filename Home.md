@@ -1,4 +1,10 @@
-Welcome to the bg3-modding-reference wiki!
+# Baldur's Gate 3 Modding Quick Reference
 
-### Contents
+## Contents
 * [Stats](Stats-Information)
+
+
+## Acknowledgements
+- Special thanks to JuuM and LostSoul
+- [Larian Studios Discord](https://discord.gg/larianstudios)
+- [BG3 Community Modding Discord](https://discord.gg/bg3mods)
