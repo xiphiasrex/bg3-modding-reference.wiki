@@ -1,5 +1,5 @@
 # Stats Quick Reference
-> Common information for Conditions/Functors/Boosts used in things like Spells, Passives, Statuses, etc.
+Common information for Conditions/Functors/Boosts used in things like Spells, Passives, Statuses, etc.
 Do **NOT** mistake this as a comprehensive listing of all data, rather as a cheatsheet with common things.
 You can use this as a starting point to search in linked pages or existing game data for additional solutions.
 
@@ -31,7 +31,7 @@ You can use this as a starting point to search in linked pages or existing game 
 
 ---
 ## Targeting
-### Used in spells to control what expressions are executed based on target rules
+### Spell Targeting
 - `GROUND`
   - Executes expressions targeting ground/floor
 - `TARGET`
@@ -44,7 +44,7 @@ You can use this as a starting point to search in linked pages or existing game 
   - AI behavior calculations use this expression, but it is not actually executed
 
 
-### Used inside functors
+### Functor Targeting
 - `SELF`
   - Changes target to be the Source entity
 - `SWAP`
@@ -62,12 +62,12 @@ You can use this as a starting point to search in linked pages or existing game 
 
 ---
 ## Conditions & Khonsu
-> In general conditions need to resolve to a ConditionResult, which is a wrapper for a true/false 
+In general conditions need to resolve to a ConditionResult, which is a wrapper for a true/false 
 value and error message. These are used to control if a particular Boost is applied or Functor is executed. 
 Also used in some places like TargetConditions, OnApplyConditions, RemoveConditions, etc.
 
 
-### Existing Conditions in base game
+### Base Game Conditions
 - [thoth conditions](https://gist.github.com/Norbyte/5628f9787b39741bfbe0918be4c823c2#file-funcs-cs-L10)
   - These are "hard-coded" condition functions
 - [CommonConditions.khn](https://bg3.norbyte.dev/search?iid=Mods/Shared/Scripts/thoth/helpers/CommonConditions.khn)
@@ -100,7 +100,7 @@ Also used in some places like TargetConditions, OnApplyConditions, RemoveConditi
 - Look at CommonConditions or scripts from other mods to see examples of how to structure functions
 
 
-### Syntax differences for Conditions in Stats vs Khonsu files
+### Conditions in Stats vs Khonsu
 - In Stats for logic operations use `and`, `or`, and `not`
   - `IsWeaponAttack() and not IsMiss()`
 - In Khonsu scripts
@@ -114,7 +114,7 @@ Also used in some places like TargetConditions, OnApplyConditions, RemoveConditi
 Depending on the "context" (casting a spell, processing an interrupt, applying a status, etc.) 
 different information is available for conditions.
 
-#### Common entity references
+#### Entity references
 - `context.Source`
   - The entity taking an action
   - It is important to consider what type of action is happening in the context.  
@@ -140,7 +140,7 @@ different information is available for conditions.
   - `Athletics`
 
 
-#### Other data frequently used
+#### Other Common Data
 - `context.HitDescription`
   - Has fields/functions like:
     - `GetDamageDoneForType(DamageTypes)`
@@ -167,12 +167,12 @@ different information is available for conditions.
     - `RollType`
 
 
-#### There are many others!  Review existing conditions or log context data to see additional fields
+**There are many others!  Review existing conditions or log context data to see additional fields**
 
 
 ---
 ## Functors & Boosts
-### Reference for Boosts/Functors in base game
+### Reference for Boosts/Functors
 - [LSLibDefinitions](https://github.com/Norbyte/lslib/blob/master/LSLibDefinitions.xml)
 - Functors `Function Type="Functor"`
 - Boosts `Function Type="Boost"`
@@ -193,7 +193,7 @@ different information is available for conditions.
 
 
 ### Lua Input Parameters
-#### Entity References for Lua Input
+#### Entity References
 - `Cause`
 - `Target`
 - `Owner`
@@ -225,7 +225,7 @@ different information is available for conditions.
 
 ---
 ## Spells
-### Spell Container Setup
+### Spell Containers
 #### Container Spell
 - Populate ContainerSpells with the child spells you want unlocked by default
 - Set spell flag IsLinkedSpellContainer
