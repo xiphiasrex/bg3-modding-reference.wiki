@@ -24,7 +24,7 @@ You can use this as a starting point to search in linked pages or existing game 
 - **TARGETING**
   - Only included if there is a need to adjust default targeting
 - **IF** 
-  - Only included if functors execution is conditional
+  - Only included if functor execution or boost activation is conditional
   - Only applies to immediate Functor/Boost after it, you must repeat conditions if they should 
     apply to multiple boosts/functors
 
@@ -90,7 +90,7 @@ Also used in some places like TargetConditions, OnApplyConditions, RemoveConditi
   - Expression `A and (B or C)` is true if `A` and either of `B` and `C` are true 
 
 
-### Creating your own condition helpers
+### Creating your own conditions
 - [mod.io guide for adding scripts](https://mod.io/g/baldursgate3/r/adding-khonsu-khn-condition-scripts)
 - Make sure your file has an extension of .khn as Windows may hide the "real" extension and make 
   the file .khn.txt

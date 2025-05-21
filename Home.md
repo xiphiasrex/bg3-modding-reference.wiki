@@ -2,7 +2,7 @@
 
 ## Contents
 * [Stats](Stats-Information)
-
+* [Animations](Animation-Information)
 
 ## Acknowledgements
 - Special thanks to JuuM and LostSoul
