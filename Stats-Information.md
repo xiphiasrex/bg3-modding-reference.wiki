@@ -217,10 +217,12 @@ different information is available for conditions.
 - `ClassLevel`
 - `ResourceRoll`
 - `STATUS.Duration`
+- `STATUS.Amount`
 
 
 #### Other Values
 - `DamageDone`
+- `foreach`
 
 
 ---
