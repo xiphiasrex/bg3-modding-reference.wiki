@@ -2,6 +2,7 @@
 
 ## Contents
 * [Stats](Stats-Information)
+* [Boosts and Functor Reference](Boost-and-Functor-Reference)
 * [Animations](Animations-Information)
 
 ## Acknowledgements
