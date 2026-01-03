@@ -3,8 +3,6 @@ This page tries to provide more descriptive detail of various functors and boost
 
 
 ## Enumerations
-<details>
-<summary>(Click to Expand)</summary>
 
 - ### AdvantageContext
 	- AttackRoll
@@ -268,12 +266,8 @@ This page tries to provide more descriptive detail of various functors and boost
 	- Cone
 	- Square
 
-</details>
-
 
 ## Functors
-<details>
-<summary>(Click to Expand)</summary>
 
 - ### AdjustRoll
 	- DESC
@@ -660,12 +654,8 @@ This page tries to provide more descriptive detail of various functors and boost
 		- SpellCastGuid: Guid
 		- IgnoreBlindness: Boolean
 
-</details>
-
 
 ## Boosts
-<details>
-<summary>(Click to Expand)</summary>
 
 - ### AC
 	- DESC
@@ -1419,12 +1409,8 @@ This page tries to provide more descriptive detail of various functors and boost
 	- Arguments
 		- **(Required)** Category: Int
 
-</details>
-
 
 ## Description Params
-<details>
-<summary>(Click to Expand)</summary>
 
 - ### ApplyStatus
 	- DESC
@@ -1468,5 +1454,3 @@ This page tries to provide more descriptive detail of various functors and boost
 	- Arguments
 		- **(Required)** HitPoints: Lua
 		- Tooltip: Guid
-
-</details>
