@@ -1,6 +1,11 @@
 # Boost and Functor Reference (WIP)
 This page tries to provide more descriptive detail of various functors and boosts outlined in LSLibDefinitions.
 
+- [Enumerations](#Enumerations)
+- [Functors](#Functors)
+- [Boosts](#Boosts)
+- [Description Params](#Description Params)
+
 
 ## Enumerations
 
