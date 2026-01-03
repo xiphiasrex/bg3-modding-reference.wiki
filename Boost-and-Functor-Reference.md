@@ -1,275 +1,10 @@
 # Boost and Functor Reference (WIP)
 This page tries to provide more descriptive detail of various functors and boosts outlined in LSLibDefinitions.
 
-- [Enumerations](#Enumerations)
 - [Functors](#Functors)
 - [Boosts](#Boosts)
 - [Descriptions](#Descriptions)
-
-
-## Enumerations
-
-- ### AdvantageContext
-	- AttackRoll
-	- AttackTarget
-	- SavingThrow
-	- AllSavingThrows
-	- Ability
-	- AllAbilities
-	- Skill
-	- AllSkills
-	- SourceDialogue
-	- DeathSavingThrow
-	- Concentration
-
-- ### AllEnum
-	- All
-
-- ### AttackRollAbility
-	- SpellCastingAbility
-	- UnarmedMeleeAbility
-	- AttackAbility
-
-- ### AttackType
-	- DirectHit
-	- MeleeWeaponAttack
-	- RangedWeaponAttack
-	- MeleeOffHandWeaponAttack
-	- RangedOffHandWeaponAttack
-	- MeleeSpellAttack
-	- RangedSpellAttack
-	- MeleeUnarmedAttack
-	- RangedUnarmedAttack
-
-- ### CriticalHitResult
-	- Success
-	- Failure
-
-- ### CriticalHitType
-	- AttackTarget
-	- AttackRoll
-
-- ### CriticalHitWhen
-	- Never
-	- Always
-	- ForcedAlways
-
-- ### DamageReductionType
-	- Half
-	- Flat
-	- Threshold
-
-- ### DealDamageWeaponDamageType
-	- MainWeaponDamageType
-	- OffhandWeaponDamageType
-	- MainMeleeWeaponDamageType
-	- OffhandMeleeWeaponDamageType
-	- MainRangedWeaponDamageType
-	- OffhandRangedWeaponDamageType
-	- SourceWeaponDamageType
-	- ThrownWeaponDamageType
-
-- ### EngineStatusType
-	- DYING
-	- HEAL
-	- KNOCKED_DOWN
-	- TELEPORT_FALLING
-	- BOOST
-	- REACTION
-	- STORY_FROZEN
-	- SNEAKING
-	- UNLOCK
-	- FEAR
-	- SMELLY
-	- INVISIBLE
-	- ROTATE
-	- MATERIAL
-	- CLIMBING
-	- INCAPACITATED
-	- INSURFACE
-	- POLYMORPHED
-	- EFFECT
-	- DEACTIVATED
-	- DOWNED
-
-- ### ExecuteWeaponFunctorsType
-	- MainHand
-	- OffHand
-	- BothHands
-
-- ### ForceFunctorAggression
-	- Aggressive
-	- Friendly
-	- Neutral
-
-- ### ForceFunctorOrigin
-	- OriginToEntity
-	- OriginToTarget
-	- TargetToEntity
-
-- ### HealingDirection
-	- Incoming
-	- Outgoing
-
-- ### Magical
-	- Magical
-	- Nonmagical
-
-- ### MovementSpeedType
-	- Stroll
-	- Walk
-	- Run
-	- Sprint
-
-- ### Nonlethal
-	- Lethal
-	- Nonlethal
-
-- ### ProficiencyBonusBoostType
-	- AttackRoll
-	- AttackTarget
-	- SavingThrow
-	- AllSavingThrows
-	- Ability
-	- AllAbilities
-	- Skill
-	- AllSkills
-	- SourceDialogue
-	- WeaponActionDC
-
-- ### ResistanceBoostFlags
-	- None
-	- Resistant
-	- Immune
-	- Vulnerable
-	- BelowDamageThreshold
-	- ResistantToMagical
-	- ImmuneToMagical
-	- VulnerableToMagical
-	- ResistantToNonMagical
-	- ImmuneToNonMagical
-	- VulnerableToNonMagical
-
-- ### ResourceReplenishType
-	- Never
-	- Default
-	- Combat
-	- Rest
-	- ShortRest
-	- FullRest
-	- ExhaustedRest
-
-- ### Result
-	- Success
-	- Failure
-
-- ### ResurrectType
-	- Living
-	- Guaranteed
-	- Construct
-	- Undead
-
-- ### RollAdjustmentType
-	- All
-	- Distribute
-
-- ### SetStatusDurationType
-	- SetMinimum
-	- ForceSet
-	- Add
-	- Multiply
-
-- ### SkillType
-	- Deception
-	- Intimidation
-	- Performance
-	- Persuasion
-	- Acrobatics
-	- SleightOfHand
-	- Stealth
-	- Arcana
-	- History
-	- Investigation
-	- Nature
-	- Religion
-	- Athletics
-	- AnimalHandling
-	- Insight
-	- Medicine
-	- Perception
-	- Survival
-
-- ### SpellCooldownType
-	- Default
-	- OncePerTurn
-	- OncePerCombat
-	- UntilRest
-	- OncePerTurnNoRealtime
-	- UntilShortRest
-	- UntilPerRestPerItem
-	- OncePerShortRestPerItem
-
-- ### StatItemSlot
-	- Helmet
-	- Breast
-	- Cloak
-	- MeleeMainHand
-	- MeleeOffHand
-	- RangedMainHand
-	- RangedOffHand
-	- Ring
-	- Underwear
-	- Boots
-	- Gloves
-	- Amulet
-	- Ring2
-	- Wings
-	- Horns
-	- Overhead
-	- MusicalInstrument
-	- VanityBody
-	- VanityBoots
-	- MainHand
-	- OffHand
-
-- ### StatsRollType
-	- Attack
-	- MeleeWeaponAttack
-	- RangedWeaponAttack
-	- MeleeSpellAttack
-	- RangedSpellAttack
-	- MeleeUnarmedAttack
-	- RangedUnarmedAttack
-	- SkillCheck
-	- SavingThrow
-	- RawAbility
-	- Damage
-	- MeleeOffHandWeaponAttack
-	- RangedOffHandWeaponAttack
-	- DeathSavingThrow
-	- MeleeWeaponDamage
-	- RangedWeaponDamage
-	- MeleeSpellDamage
-	- RangedSpellDamage
-	- MeleeUnarmedDamage
-	- RangedUnarmedDamage
-
-- ### SummonDuration
-	- UntilLongRest
-	- Permanent
-
-- ### SurfaceLayer
-	- Ground
-	- Cloud
-
-- ### UnlockSpellType
-	- Singular
-	- AddChildren
-	- MostPowerful
-
-- ### ZoneShape
-	- Cone
-	- Square
+- [Enumerations](#Enumerations)
 
 
 ## Functors
@@ -1459,3 +1194,268 @@ This page tries to provide more descriptive detail of various functors and boost
 	- Arguments
 		- **(Required)** HitPoints: Lua
 		- Tooltip: Guid
+
+
+## Enumerations
+
+- ### AdvantageContext
+	- AttackRoll
+	- AttackTarget
+	- SavingThrow
+	- AllSavingThrows
+	- Ability
+	- AllAbilities
+	- Skill
+	- AllSkills
+	- SourceDialogue
+	- DeathSavingThrow
+	- Concentration
+
+- ### AllEnum
+	- All
+
+- ### AttackRollAbility
+	- SpellCastingAbility
+	- UnarmedMeleeAbility
+	- AttackAbility
+
+- ### AttackType
+	- DirectHit
+	- MeleeWeaponAttack
+	- RangedWeaponAttack
+	- MeleeOffHandWeaponAttack
+	- RangedOffHandWeaponAttack
+	- MeleeSpellAttack
+	- RangedSpellAttack
+	- MeleeUnarmedAttack
+	- RangedUnarmedAttack
+
+- ### CriticalHitResult
+	- Success
+	- Failure
+
+- ### CriticalHitType
+	- AttackTarget
+	- AttackRoll
+
+- ### CriticalHitWhen
+	- Never
+	- Always
+	- ForcedAlways
+
+- ### DamageReductionType
+	- Half
+	- Flat
+	- Threshold
+
+- ### DealDamageWeaponDamageType
+	- MainWeaponDamageType
+	- OffhandWeaponDamageType
+	- MainMeleeWeaponDamageType
+	- OffhandMeleeWeaponDamageType
+	- MainRangedWeaponDamageType
+	- OffhandRangedWeaponDamageType
+	- SourceWeaponDamageType
+	- ThrownWeaponDamageType
+
+- ### EngineStatusType
+	- DYING
+	- HEAL
+	- KNOCKED_DOWN
+	- TELEPORT_FALLING
+	- BOOST
+	- REACTION
+	- STORY_FROZEN
+	- SNEAKING
+	- UNLOCK
+	- FEAR
+	- SMELLY
+	- INVISIBLE
+	- ROTATE
+	- MATERIAL
+	- CLIMBING
+	- INCAPACITATED
+	- INSURFACE
+	- POLYMORPHED
+	- EFFECT
+	- DEACTIVATED
+	- DOWNED
+
+- ### ExecuteWeaponFunctorsType
+	- MainHand
+	- OffHand
+	- BothHands
+
+- ### ForceFunctorAggression
+	- Aggressive
+	- Friendly
+	- Neutral
+
+- ### ForceFunctorOrigin
+	- OriginToEntity
+	- OriginToTarget
+	- TargetToEntity
+
+- ### HealingDirection
+	- Incoming
+	- Outgoing
+
+- ### Magical
+	- Magical
+	- Nonmagical
+
+- ### MovementSpeedType
+	- Stroll
+	- Walk
+	- Run
+	- Sprint
+
+- ### Nonlethal
+	- Lethal
+	- Nonlethal
+
+- ### ProficiencyBonusBoostType
+	- AttackRoll
+	- AttackTarget
+	- SavingThrow
+	- AllSavingThrows
+	- Ability
+	- AllAbilities
+	- Skill
+	- AllSkills
+	- SourceDialogue
+	- WeaponActionDC
+
+- ### ResistanceBoostFlags
+	- None
+	- Resistant
+	- Immune
+	- Vulnerable
+	- BelowDamageThreshold
+	- ResistantToMagical
+	- ImmuneToMagical
+	- VulnerableToMagical
+	- ResistantToNonMagical
+	- ImmuneToNonMagical
+	- VulnerableToNonMagical
+
+- ### ResourceReplenishType
+	- Never
+	- Default
+	- Combat
+	- Rest
+	- ShortRest
+	- FullRest
+	- ExhaustedRest
+
+- ### Result
+	- Success
+	- Failure
+
+- ### ResurrectType
+	- Living
+	- Guaranteed
+	- Construct
+	- Undead
+
+- ### RollAdjustmentType
+	- All
+	- Distribute
+
+- ### SetStatusDurationType
+	- SetMinimum
+	- ForceSet
+	- Add
+	- Multiply
+
+- ### SkillType
+	- Deception
+	- Intimidation
+	- Performance
+	- Persuasion
+	- Acrobatics
+	- SleightOfHand
+	- Stealth
+	- Arcana
+	- History
+	- Investigation
+	- Nature
+	- Religion
+	- Athletics
+	- AnimalHandling
+	- Insight
+	- Medicine
+	- Perception
+	- Survival
+
+- ### SpellCooldownType
+	- Default
+	- OncePerTurn
+	- OncePerCombat
+	- UntilRest
+	- OncePerTurnNoRealtime
+	- UntilShortRest
+	- UntilPerRestPerItem
+	- OncePerShortRestPerItem
+
+- ### StatItemSlot
+	- Helmet
+	- Breast
+	- Cloak
+	- MeleeMainHand
+	- MeleeOffHand
+	- RangedMainHand
+	- RangedOffHand
+	- Ring
+	- Underwear
+	- Boots
+	- Gloves
+	- Amulet
+	- Ring2
+	- Wings
+	- Horns
+	- Overhead
+	- MusicalInstrument
+	- VanityBody
+	- VanityBoots
+	- MainHand
+	- OffHand
+
+- ### StatsRollType
+	- Attack
+	- MeleeWeaponAttack
+	- RangedWeaponAttack
+	- MeleeSpellAttack
+	- RangedSpellAttack
+	- MeleeUnarmedAttack
+	- RangedUnarmedAttack
+	- SkillCheck
+	- SavingThrow
+	- RawAbility
+	- Damage
+	- MeleeOffHandWeaponAttack
+	- RangedOffHandWeaponAttack
+	- DeathSavingThrow
+	- MeleeWeaponDamage
+	- RangedWeaponDamage
+	- MeleeSpellDamage
+	- RangedSpellDamage
+	- MeleeUnarmedDamage
+	- RangedUnarmedDamage
+
+- ### SummonDuration
+	- UntilLongRest
+	- Permanent
+
+- ### SurfaceLayer
+	- Ground
+	- Cloud
+
+- ### UnlockSpellType
+	- Singular
+	- AddChildren
+	- MostPowerful
+
+- ### ZoneShape
+	- Cone
+	- Square
