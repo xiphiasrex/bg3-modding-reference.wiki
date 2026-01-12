@@ -17,7 +17,7 @@ Information on which entity is context.Target and context.Source in each StatsFu
 - ### OnProjectileExploded
     - Passive owner's Projectile Explodes
 	    - context.Target = Passive owner
-    - Notes: When projectile lands
+    - Notes: When projectile lands.
 
 - ### OnAttack
     - Passive owner attacks
@@ -151,7 +151,8 @@ Information on which entity is context.Target and context.Source in each StatsFu
         - context.Source = Passive owner*
     - Notes: `context.Source` in `StatsFunctorConditions`, either in `StatsFunctors`.
 
-- ### OnInventoryChanged`  - Item is added to or rearranged inside Passive owner
+- ### OnInventoryChanged
+    - Item is added to or rearranged inside Passive owner
         - context.Target = Passive owner
         - context.Source = Passive owner*
     - Notes: `context.Source` in `StatsFunctorConditions`, either in `StatsFunctors`.
@@ -168,7 +169,8 @@ Information on which entity is context.Target and context.Source in each StatsFu
         - context.Source = Passive owner
     - Notes: Can check tags on item.
 
-- ### OnProficiencyChange`  - Passive owner gains or loses proficiency (Instruments, Weapons)
+- ### OnProficiencyChange
+    - Passive owner's gains or loses proficeincy
         - context.Target = Passive owner
     - Notes: `ApplyStatus` will not have a Source.
 
@@ -197,7 +199,7 @@ Information on which entity is context.Target and context.Source in each StatsFu
     - Notes: `context.Source` in `Conditions`, either in `StatsFunctors`. Triggers when a toggle passive is added not when toggled on. Can loop if applying a status that has a passive.
 
 ### Extra
-- ### OnInterruptUsed`
+- ### OnInterruptUsed
 - Notes:
 
 - ### OnEntityAttackedWithinMeleeRange
