@@ -3,7 +3,7 @@
 ## Contents
 * [Stats](Stats-Information)
 * [Boosts and Functor Reference](Boost-and-Functor-Reference)
-* [StatsFunctorContext](StatsFunctorContext-Default-Enities)
+* [StatsFunctorContext](StatsFunctorContext-Default-Entities)
 * [Animations](Animations-Information)
 
 ## Acknowledgements
